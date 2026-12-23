@@ -29,8 +29,6 @@
   (gnu packages inkscape)
   (gnu packages libreoffice)
   (gnu packages linux)
-  (gnu packages lisp)
-  (gnu packages lisp-xyz)
   (gnu packages lxde)
   (gnu packages networking)
   (gnu packages package-management)
@@ -57,7 +55,8 @@
   (gnu packages xorg)
   (nongnu packages messaging)
   (nongnu packages mozilla)
-  (suika-chan packages ci))
+  (suika-chan packages ci)
+  (suika-chan packages window-management))
 (home-environment
   (packages (list
     7zip
@@ -120,9 +119,6 @@
     rclone
     ristretto
     rsync
-    sbcl
-    sbcl-cl-ppcre
-    sbcl-local-time
     secrets
     setxkbmap
     signal-desktop
@@ -136,6 +132,7 @@
     webp-pixbuf-loader
     wireguard-tools
     wireshark
+    wmutils
     xclip
     xdg-desktop-portal-gtk
     xdg-utils
