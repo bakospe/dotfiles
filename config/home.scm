@@ -42,6 +42,7 @@
   (gnu packages ssh)
   (gnu packages suckless)
   (gnu packages sync)
+  (gnu packages terminals)
   (gnu packages tls)
   (gnu packages tmux)
   (gnu packages tor-browsers)
@@ -95,9 +96,9 @@
     iftop
     imagemagick
     inkscape
+    kitty
     libreoffice
     lm-sensors
-    lxterminal
     mpv
     nmap
     ntfs-3g
