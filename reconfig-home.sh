@@ -16,6 +16,7 @@ cd -
 for X in normal webapps; do
     install -m644 user.$X.js $(realpath ~/.mozilla/firefox/*.$X)/user.js ||:
 done
+install -m644 chatLanguageModels.json ~/.config/Code/User/
 dconf write /org/gtk/settings/file-chooser/show-hidden true
 dconf write /org/gnome/gedit/preferences/editor/tabs-size "uint32 2"
 dconf write /org/gnome/gedit/preferences/editor/insert-spaces true

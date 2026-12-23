@@ -25,9 +25,6 @@ fi
 if [ ! -e ~/.config/Code/User/keybindings.json ]; then
     touch ~/.config/Code/User/keybindings.json
 fi
-if [ ! -e ~/.config/Code/User/chatLanguageModels.json ]; then
-    touch ~/.config/Code/User/chatLanguageModels.json
-fi
 exec guix time-machine \
     --channels=$HOME/.config/guix/channels.pinned.scm \
     -- \
@@ -47,7 +44,6 @@ exec guix time-machine \
     --expose=$HOME/.copilot/copilot-instructions.md \
     --expose=$(realpath ~/.config/Code/User/settings.json) \
     --expose=$(realpath ~/.config/Code/User/keybindings.json) \
-    --expose=$(realpath ~/.config/Code/User/chatLanguageModels.json) \
     --share=/dev/shm \
     --share=$HOME/.vscode \
     --share=$HOME/.vscode-shared \
