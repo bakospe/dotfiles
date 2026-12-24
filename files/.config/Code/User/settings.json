@@ -41,6 +41,7 @@
   "telemetry.telemetryLevel": "off",
   "telemetry.feedback.enabled": false,
   "workbench.enableExperiments": false,
-  "workbench.colorTheme": "Solarized Light"
+  "workbench.colorTheme": "Solarized Light",
+  "terminal.integrated.environmentChangesRelaunch": true
 }
 
