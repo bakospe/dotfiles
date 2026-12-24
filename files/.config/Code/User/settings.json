@@ -42,6 +42,6 @@
   "telemetry.feedback.enabled": false,
   "workbench.enableExperiments": false,
   "workbench.colorTheme": "Solarized Light",
-  "terminal.integrated.environmentChangesRelaunch": true
+  "terminal.integrated.enablePersistentSessions": false
 }
 
